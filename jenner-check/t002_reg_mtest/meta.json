@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_reg_mtest",
+  "source_file": "9705 Final Code.sas",
+  "source_blob_sha": "3b732b44b6b089c3c6df295237fcd730fe213265",
+  "source_commit": "56fb5d876a3e16b60d10633a194b632ba8fb6b50",
+  "notes": "Reduced-model PROC REG step with two labeled MTEST statements (OVERALL, PARTIAL11) isolating whether Colour1 individually contributes, unmodified from the original script apart from dropping the ODS PDF wrapper and the dlgcdir()/PROC IMPORT DATAFILE=\"Peas.csv\" local-path setup, replaced with the same inline DATALINES data step as t001 so the bundle is self-contained. Runs cleanly (status ok, exit 0); the run also surfaced a genuine Jenner MTEST rendering gap, filed as EastAgile/jenner-language regression test 468312 -- not mentioned further here since this file is internal-only."
+}

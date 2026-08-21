@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_corr_matrix",
+  "source_file": "9705 Final Code.sas",
+  "source_blob_sha": "3b732b44b6b089c3c6df295237fcd730fe213265",
+  "source_commit": "56fb5d876a3e16b60d10633a194b632ba8fb6b50",
+  "notes": "PROC CORR with plots=matrix over the six pea sensory response variables, unmodified from the original script apart from dropping the ODS PDF wrapper and the dlgcdir()/PROC IMPORT DATAFILE=\"Peas.csv\" local-path setup, replaced with the same inline DATALINES data step as t001 so the bundle is self-contained."
+}

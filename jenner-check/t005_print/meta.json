@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_print",
+  "source_file": "9705 Final Code.sas",
+  "source_blob_sha": "3b732b44b6b089c3c6df295237fcd730fe213265",
+  "source_commit": "56fb5d876a3e16b60d10633a194b632ba8fb6b50",
+  "notes": "PROC PRINT of the imported Peas dataset, unmodified from the original script apart from dropping the dlgcdir()/PROC IMPORT DATAFILE=\"Peas.csv\" local-path setup that fed it, replaced with the same inline DATALINES data step as t001 so the bundle is self-contained."
+}

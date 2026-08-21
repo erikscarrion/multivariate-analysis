@@ -1,0 +1,15 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.peas
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote work.peas (20 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CANCORR data=work.peas ncan=None vprefix=V wprefix=W
+
+NOTE: Using Python/scipy for canonical correlation analysis
+NOTE: PROC CANCORR: 20 observations, 6 VAR variables, 6 WITH variables
+NOTE: PROC CANCORR partial — the VDEP / VREG multivariate-regression statistics are not computed. If you need this fully implemented, contact us — implementation may be added on request.

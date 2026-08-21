@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cancorr",
+  "source_file": "9705 Final Code.sas",
+  "source_blob_sha": "3b732b44b6b089c3c6df295237fcd730fe213265",
+  "source_commit": "56fb5d876a3e16b60d10633a194b632ba8fb6b50",
+  "notes": "PROC CANCORR ALL, the paper's core canonical correlation technique relating the six pea sensory scores (WITH) to the reduced predictor set (VAR), unmodified from the original script apart from dropping the ODS PDF wrapper, the dlgcdir()/PROC IMPORT DATAFILE=\"Peas.csv\" local-path setup (replaced with the same inline DATALINES data step as t001), and adding an explicit DATA=work.peas (the original relied on implicit most-recently-created-dataset defaulting). The explicit DATA= was needed because the run also surfaced a genuine Jenner gap in _LAST_/SYSLAST tracking after PROC IMPORT, filed as EastAgile/jenner-language regression test 468313 -- not mentioned further here since this file is internal-only."
+}
