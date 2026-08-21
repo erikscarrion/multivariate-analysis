@@ -1,0 +1,180 @@
+                                               Stepwise Subset Selection
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: Flavour                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2        20.38272     10.19136     72.28    <.0001
+Error                  17         2.39690      0.14099                    
+Corrected Total        19        22.77963                                 
+
+Root MSE           0.37549    R-Square            0.8948
+Dependent Mean       5.37300    Adj R-Sq            0.8824
+Coeff Var          6.98850
+
+                         Parameter Estimates                          
+
+Variable              DF  Estimate  Standard Error   t Value  Pr > |t|
+--------------  --------  --------  --------------  --------  --------
+Intercept              1   4.57249         1.72815      2.65    0.0170
+SucrosePercent         1   0.65439         0.19979      3.28    0.0045
+Tenderometer           1  -0.01524         0.00677     -2.25    0.0380
+
+               Summary of Stepwise Selection                
+
+    Step  Variable Entered/Removed  Variable          Pr > F
+--------  ------------------------  --------------  --------
+       1  Entered                   sucrosepercent    <.0001
+       2  Entered                   tenderometer      0.0380
+       3  Entered                   totalglucose1     0.0959
+       4  Removed                   totalglucose1     0.0959
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL2                                                      
+                                               Dependent Variable: Sweet                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2        23.42136     11.71068    118.08    <.0001
+Error                  17         1.68601      0.09918                    
+Corrected Total        19        25.10738                                 
+
+Root MSE           0.31492    R-Square            0.9328
+Dependent Mean       5.47750    Adj R-Sq            0.9249
+Coeff Var          5.74942
+
+                         Parameter Estimates                          
+
+Variable              DF  Estimate  Standard Error   t Value  Pr > |t|
+--------------  --------  --------  --------------  --------  --------
+Intercept              1   4.23597         1.44940      2.92    0.0095
+SucrosePercent         1   0.74411         0.16756      4.44    0.0004
+Tenderometer           1  -0.01485         0.00568     -2.61    0.0181
+
+                   Summary of Stepwise Selection                    
+
+    Step  Variable Entered/Removed  Variable                  Pr > F
+--------  ------------------------  ----------------------  --------
+       1  Entered                   sucrosepercent            <.0001
+       2  Entered                   tenderometer              0.0181
+       3  Entered                   drymatterafterfreezing    0.1056
+       4  Removed                   drymatterafterfreezing    0.1056
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL3                                                      
+                                               Dependent Variable: Fruity                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        15.00813     15.00813     91.76    <.0001
+Error                  18         2.94417      0.16356                    
+Corrected Total        19        17.95230                                 
+
+Root MSE           0.40443    R-Square            0.8360
+Dependent Mean       3.57450    Adj R-Sq            0.8269
+Coeff Var         11.31436
+
+                         Parameter Estimates                          
+
+Variable              DF  Estimate  Standard Error   t Value  Pr > |t|
+--------------  --------  --------  --------------  --------  --------
+Intercept              1  -0.43003         0.42772     -1.01    0.3280
+SucrosePercent         1   0.92270         0.09633      9.58    <.0001
+
+               Summary of Stepwise Selection                
+
+    Step  Variable Entered/Removed  Variable          Pr > F
+--------  ------------------------  --------------  --------
+       1  Entered                   sucrosepercent    <.0001
+       2  Entered                   tenderometer      0.0644
+       3  Removed                   tenderometer      0.0644
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL4                                                      
+                                             Dependent Variable: OffFlavour                                             
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        11.58521     11.58521     64.28    <.0001
+Error                  18         3.24422      0.18023                    
+Corrected Total        19        14.82943                                 
+
+Root MSE           0.42454    R-Square            0.7812
+Dependent Mean       2.73400    Adj R-Sq            0.7691
+Coeff Var         15.52817
+
+                         Parameter Estimates                          
+
+Variable              DF  Estimate  Standard Error   t Value  Pr > |t|
+--------------  --------  --------  --------------  --------  --------
+Intercept              1   6.25236         0.44899     13.93    <.0001
+SucrosePercent         1  -0.81068         0.10112     -8.02    <.0001
+
+               Summary of Stepwise Selection                
+
+    Step  Variable Entered/Removed  Variable          Pr > F
+--------  ------------------------  --------------  --------
+       1  Entered                   sucrosepercent    <.0001
+       2  Entered                   tenderometer      0.0787
+       3  Removed                   tenderometer      0.0787
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL5                                                      
+                                             Dependent Variable: Mealiness                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        25.65263     25.65263     80.57    <.0001
+Error                  18         5.73119      0.31840                    
+Corrected Total        19        31.38381                                 
+
+Root MSE           0.56427    R-Square            0.8174
+Dependent Mean       4.36325    Adj R-Sq            0.8072
+Coeff Var         12.93230
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -3.26713         0.85941     -3.80    0.0013
+DryMatter         1   0.40415         0.04503      8.98    <.0001
+
+               Summary of Stepwise Selection               
+
+    Step  Variable Entered/Removed  Variable         Pr > F
+--------  ------------------------  -------------  --------
+       1  Entered                   drymatter        <.0001
+       2  Entered                   totalglucose1    0.0769
+       3  Removed                   totalglucose1    0.0769
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL6                                                      
+                                              Dependent Variable: Hardness                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        28.52550     28.52550    325.89    <.0001
+Error                  18         1.57555      0.08753                    
+Corrected Total        19        30.10105                                 
+
+Root MSE           0.29586    R-Square            0.9477
+Dependent Mean       4.75550    Adj R-Sq            0.9448
+Coeff Var          6.22133
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -3.29081         0.45060     -7.30    <.0001
+DryMatter         1   0.42618         0.02361     18.05    <.0001
+
+              Summary of Stepwise Selection               
+
+    Step  Variable Entered/Removed  Variable        Pr > F
+--------  ------------------------  ------------  --------
+       1  Entered                   drymatter       <.0001
+       2  Entered                   tenderometer    0.0780
+       3  Removed                   tenderometer    0.0780
+

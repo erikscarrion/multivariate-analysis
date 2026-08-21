@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_reg_stepwise",
+  "source_file": "9705 Final Code.sas",
+  "source_blob_sha": "3b732b44b6b089c3c6df295237fcd730fe213265",
+  "source_commit": "56fb5d876a3e16b60d10633a194b632ba8fb6b50",
+  "notes": "Stepwise best-subset PROC REG selection over the 6 pea sensory response variables against 11 physical/chemical predictors, unmodified from the original script apart from dropping the ODS PDF wrapper and the dlgcdir()/PROC IMPORT DATAFILE=\"Peas.csv\" local-path setup, replaced with an inline DATALINES data step in autoexec.sas so the bundle is self-contained (no input/ file dependency). The datalines are 20 rows built from the repo's own peas.dat (12 real columns, unmodified values) with 5 predictor columns the script references but peas.dat does not carry (Whiteness, Colour1, Colour2, Colour3, Skin) synthesized with plausible numeric ranges so the model statement's full predictor list can run as written."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-21T06:20:00Z",
+  "_captured_run_id": "captured during jenner-check self-check",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.peas (20 rows, 17 columns).",
+    "NOTE: PROC CANCORR data=work.peas ncan=None vprefix=V wprefix=W",
+    "NOTE: PROC CANCORR: 20 observations, 6 VAR variables, 6 WITH variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
